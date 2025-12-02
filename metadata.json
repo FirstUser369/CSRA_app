@@ -1,0 +1,5 @@
+{
+  "name": "Cost & Schedule Risk Analysis Tool",
+  "description": "A comprehensive web-based tool for Cost and Schedule Risk Analysis (CSRA) on large infrastructure projects. It allows for project structuring, risk identification, Monte Carlo simulation, and probabilistic forecasting of project costs and schedules.",
+  "requestFramePermissions": []
+}
